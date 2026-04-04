@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Formulas</title>
+
+<link rel="stylesheet" href="styles.css">
+
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['\\(','\\)']],
+	displayMath: [['\\[','\\]']]
+  },
+  chtml: {
+    scale: 1.1
+  }
+};
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+</head>
+
+<body>
+
+<div class="top-bar">
+  <p class="table-link">
+    <a href="index.html">Home</a> |
+    <a href="formulas.html">Formulas</a> |
+	<a href="z-table.html"><em>z</em> Scores Table</a> |
+    <a href="t-table.html"><em>t</em> Distribution Table</a> |
+    <a href="chi-square.html">χ² Distribution Table</a> |
+  </p>
+</div>
+
+<!--
+<h2 id="formulas">Formulas</h2>
+
+<header>
+<h1>Intro to Statistics</h1>
+<p class="subtitle">Formula Reference</p>
+</header>
+-->
+
+<section class="chapter">
+
+<h2>Chapter 3 – Descriptive Statistics</h2>
+
+<div class="formula-grid">
+
+<div class="card">
+<h3>Mean</h3>
+\[
+\bar{x} = \frac{\sum x}{n}
+\]
+</div>
+
+<div class="card">
+<h3>Mean (Frequency Table)</h3>
+\[
+\bar{x} = \frac{\sum (f \cdot x)}{\sum f}
+\]
+</div>
+
+<div class="card">
+<h3>Sample Standard Deviation</h3>
+\[
+s = \sqrt{\frac{\sum (x-\bar{x})^2}{n-1}}
+\]
+</div>
+
+<div class="card">
+<h3>Shortcut Standard Deviation</h3>
+\[
+s = \sqrt{\frac{n\sum x^2-(\sum x)^2}{n(n-1)}}
+\]
+</div>
+
+<div class="card">
+<h3>Standard Deviation (frequency table)</h3>
+\[
+s = \sqrt{\frac{n[\sum (f \cdot x^2)] - [\sum (f \cdot x)]^2}{n(n - 1)}}
+\]
+</div>
+
+<div class="card">
+<h3>Variance</h3>
+\[
+s^2
+\]
+</div>
+
+</div>
+</section>
+
+
+
+<section class="chapter">
+
+<h2>Chapter 4 – Probability</h2>
+
+<div class="formula-grid">
+
+<div class="card">
+<h3>Mutually Exclusive events</h3>
+\[
+P(A \text{ or } B)=P(A)+P(B)
+\]
+</div>
+
+<div class="card">
+<h3>Not Mutually Exclusive events</h3>
+\[
+P(A \text{ or } B)=P(A)+P(B) - P(A \text{ and } B)
+\]
+</div>
+
+<div class="card">
+<h3>Independent Events</h3>
+\[
+P(A \text{ and } B) = P(A) \cdot P(B)
+\]
+</div>
+
+<div class="card">
+<h3>Dependent Events</h3>
+\[
+P(A \text{ and } B) = P(A) \cdot P(B | A)
+\]
+</div>
+
+<div class="card">
+<h3>Rule of Complements</h3>
+\[
+P(\overline{A}) = 1 - P(A)
+\]
+</div>
+
+<div class="card">
+<h3>Permutations (no elements alike)</h3>
+\[
+_nP_r=\frac{n!}{(n-r)!}
+\]
+</div>
+
+<div class="card">
+<h3>Permutations (\(n_1\) alike, ...)</h3>
+\[
+\frac{n!}{n_1! \; n_2! \; \cdots \; n_k!}
+\]
+</div>
+
+<div class="card">
+<h3>Combinations</h3>
+\[
+_nC_r=\frac{n!}{(n-r)!r!}
+\]
+</div>
+
+</div>
+</section>
+
+
+
+<section class="chapter">
+
+<h2>Chapter 5 – Probability Distributions</h2>
+
+<div class="formula-grid">
+
+<div class="card">
+<h3>Mean (Probability Distribution)</h3>
+\[
+\mu = \sum [ x \cdot P(x) ]
+\]
+</div>
+
+<div class="card">
+<h3>Standard Deviation (Probability Distribution)</h3>
+\[
+\sigma = \sqrt{\sum [x^2 \cdot P(x)]-\mu^2}
+\]
+</div>
+
+<div class="card">
+<h3>Binomial Probability</h3>
+\[
+P(x)=\frac{n!}{(n-x)! \; x!} \cdot p^x \cdot q^{n-x}
+\]
+</div>
+
+<div class="card">
+<h3>Mean (binomial)</h3>
+\[
+\mu=n \cdot p
+\]
+</div>
+
+<div class="card">
+<h3>Variance (binomial)</h3>
+\[
+\sigma^2=n \cdot p \cdot q
+\]
+</div>
+
+<div class="card">
+<h3>Standard Deviation (binomial)</h3>
+\[
+\sigma = \sqrt{n \cdot p \cdot q}
+\]
+</div>
+
+<div class="card">
+<h3>Poisson Distribution</h3>
+\[
+P(x)=\frac{\mu^x \cdot e^{-\mu}}{x!} \;\; \text{ where } \;\; e = 2.71828
+\]
+</div>
+
+</div>
+</section>
+
+
+<h2>Chapter 7 – Confidence Intervals (One Population)</h2>
+
+<div class="formula-grid">
+
+<div class="card">
+<h3>Proportion</h3>
+\[
+\hat{p} - E < p < \hat{p} + E
+\]
+</div>
+
+<div class="card">
+<h3>Margin of Error (Proportion)</h3>
+\[
+E = z_{\alpha/2}\sqrt{\frac{\hat{p}\hat{q}}{n}}
+\]
+</div>
+
+<div class="card">
+<h3>Mean</h3>
+\[
+\bar{x} - E < \mu < \bar{x} + E
+\]
+</div>
+
+<div class="card">
+<h3>Margin of Error (\(\sigma\) unknown)</h3>
+\[
+E = t_{\alpha/2}\frac{s}{\sqrt{n}}
+\]
+</div>
+
+<div class="card">
+<h3>Margin of Error (\(\sigma\) known)</h3>
+\[
+E = z_{\alpha/2}\frac{\sigma}{\sqrt{n}}
+\]
+</div>
+
+<div class="card">
+<h3>Variance</h3>
+\[
+\frac{(n - 1)s^2}{\chi_R^2} < \sigma^2 < \frac{(n - 1)s^2}{\chi_L^2}
+\]
+</div>
+
+</div>
+</section>
+
+
+
+<section class="chapter">
+
+<h2>Chapter 7 – Sample Size Determination</h2>
+
+<div class="formula-grid">
+
+<div class="card">
+<h3>Proportion (no prior estimate so \( \hat{p} \) and \( \hat{q} \) are unknown)</h3>
+\[
+n = \frac{[z_{\alpha/2}]^2 \cdot 0.25}{E^2}
+\]
+</div>
+
+<div class="card">
+<h3>Proportion (with prior estimate so \( \hat{p} \) and \( \hat{q} \) are known)</h3>
+\[
+n = \frac{[z_{\alpha/2}]^2 \cdot \hat{p}\hat{q}}{E^2}
+\]
+</div>
+
+<div class="card">
+<h3>Mean</h3>
+\[
+n = \left[\frac{z_{\alpha/2}\sigma}{E}\right]^2
+\]
+</div>
+
+</div>
+</section>
+
+<section class="chapter">
+
+<h2>Chapter 8 – Test Statistics (one population)</h2>
+
+<div class="formula-grid">
+
+<div class="card">
+<h3>Proportion - one population</h3>
+\[
+z = \frac{\hat{p}-p}{\sqrt{\frac{pq}{n}}}
+\]
+</div>
+
+<div class="card">
+<h3>Mean - one population (σ unknown)</h3>
+\[
+t = \frac{\overline{x}-\mu}{\frac{s}{\sqrt{n}}}
+\]
+</div>
+
+<div class="card">
+<h3>Mean - one population (σ known)</h3>
+\[
+z = \frac{\overline{x}-\mu}{\frac{\sigma}{\sqrt{n}}}
+\]
+</div>
+
+<div class="card">
+<h3>Standard deviation or variance - one population</h3>
+\[
+\chi = \frac{(n - 1)s^2}{\sigma^2}
+\]
+</div>
+
+
+</div>
+</section>
+
+
+
+
+</body>
+</html>
